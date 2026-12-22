@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Node-Toad 🐸
 
-<!--
-**node-toad/node-toad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Engineering and technology leader | AI-enabled engineering, simulation and digital twins**
 
-Here are some ideas to get you started:
+I'm a mechanical engineer with 25 years of experience across energy, defense and aerospace. I started out in structural analysis and now lead engineering platforms and methods in the energy industry, where I help engineering teams put AI, simulation and automation to work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+On GitHub, I build AI-enabled business automation solutions for small and medium-sized businesses.
+
+## What I work on
+
+- **AI for engineering:** generative AI for document review, engineering agents and automated documentation
+- **Simulation and digital twins:** CAE strategy, virtual testing and automated design workflows
+- **Scientific computing:** GPU/CPU infrastructure and virtual desktops for engineering teams
+- **Industrial IoT:** edge monitoring and predictive failure analytics
 -->
